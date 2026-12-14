@@ -14,8 +14,8 @@
     when: T('June 2027', 'يونيو 2027'),
     host: T('The National Alliance for Civil Development Work', 'التحالف الوطني للعمل الأهلي التنموي'),
     concept: T(
-      "A high-level national and international platform that brings Government, Civil Society, Business, Investors, Development Partners, Academia and Innovators together around Egypt's development priorities.",
-      'قمة وطنية ودولية رفيعة المستوى تجمع الحكومة والمجتمع المدني وقطاع الأعمال والمستثمرين وشركاء التنمية والأوساط الأكاديمية والمبتكرين حول أولويات التنمية في مصر.'
+      "A high-level Egyptian summit that brings Government together with local and international participation: Government, Civil Society, Business, Investors, Development Partners, Academia and Innovators, with some international participants, around Egypt's development priorities.",
+      'قمة مصرية رفيعة المستوى تجمع الحكومة بمشاركات محلية ودولية، تجمع الحكومة والمجتمع المدني وقطاع الأعمال والمستثمرين وشركاء التنمية والأوساط الأكاديمية والمبتكرين وبعض المشاركات الدولية حول أولويات التنمية في مصر.'
     )
   };
 
@@ -130,16 +130,6 @@
 
   // Words about the Alliance — from the file "NACDW .pdf". The Arabic is a translation of the file's English text.
   var quotes = [
-    { key: 'sisi-2023', img: 'assets/img/speech/sisi.jpg', pos: '30% 30%', long: true, tag: T('Conference 2023', 'مؤتمر التحالف 2023'),
-      who: T('President Abdel Fattah El-Sisi', 'الرئيس عبد الفتاح السيسي'), short: T('The President', 'الرئيس'),
-      where: T('National Alliance for Civil Development Work Conference 2023', 'مؤتمر التحالف الوطني للعمل الأهلي التنموي 2023'),
-      text: T('I extend my greetings and appreciation to all the entities within the Alliance, as well as to those engaged in charitable work—a role we truly need, as these organizations are performing their duties efficiently. I call upon more entities to join the Alliance, for this concerted and organized effort will, in turn, have an impact on the economic and health sectors. My sincere thanks go to all contributors—whether from within Egypt or abroad—and to all donors. We need to exert greater effort to address the economic crisis and its repercussions, and I invite everyone to contribute.',
-        'أوجّه التحية والتقدير لكل الجهات الموجودة في التحالف، ولكل العاملين في العمل الخيري، وهو دور نحتاجه بالفعل، فهذه المؤسسات تؤدي دورها بكفاءة. وأدعو المزيد من الجهات إلى الانضمام إلى التحالف، فهذا الجهد المتضافر والمنظَّم سيكون له بدوره أثر على القطاعين الاقتصادي والصحي. وكل الشكر لكل المساهمين، من داخل مصر أو من خارجها، ولكل المتبرعين. نحتاج إلى بذل مزيد من الجهد لمواجهة الأزمة الاقتصادية وتداعياتها، وأدعو الجميع إلى المساهمة.') },
-    { key: 'sisi-ktf', img: 'assets/img/speech/sisi.jpg', pos: '30% 30%', tag: T('“Shoulder to Shoulder”', 'مبادرة «كتف في كتف»'),
-      who: T('President Abdel Fattah El-Sisi', 'الرئيس عبد الفتاح السيسي'), short: T('The President', 'الرئيس'),
-      where: T('Launch ceremony of the "Shoulder to Shoulder" initiative', 'احتفالية إطلاق مبادرة «كتف في كتف»'),
-      text: T("Many thanks to everyone who contributed to this success—volunteers, institutions, and stakeholders—under the umbrella of the 'National Alliance for Civil Development Work' and 'Al-Watan'.",
-        'كل الشكر لكل من ساهم في هذا النجاح، من متطوعين ومؤسسات وجهات فاعلة، تحت مظلة «التحالف الوطني للعمل الأهلي التنموي» و«الوطن».') },
     { key: 'khaled', img: 'assets/img/speech/khaled.jpg', pos: '45% 30%', tag: T('Chairman of the Board', 'رئيس مجلس الأمناء'),
       who: T('Khaled Abdel Aziz', 'خالد عبد العزيز'), short: T('Khaled Abdel Aziz', 'خالد عبد العزيز'),
       where: T('Chairman of the Board of Trustees, National Alliance for Civil Development Work', 'رئيس مجلس أمناء التحالف الوطني للعمل الأهلي التنموي'),

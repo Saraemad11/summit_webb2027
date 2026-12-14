@@ -20,13 +20,12 @@
   // The parts of the summit page, in page order (built each time so they follow the language).
   function sections() {
     return [
-      ['speech', 'quote', tt('The President’s word', 'كلمة الرئيس'), tt('The President and the Alliance leaders', 'كلمة الرئيس وقيادات التحالف')],
+      ['speech', 'quote', tt('Alliance leaders', 'كلمات قيادات التحالف'), tt('From the Alliance leaders', 'من كلمات قيادات التحالف')],
       ['concept', 'info', tt('Summit Concept', 'مفهوم القمة'), tt('What the Summit is', 'ما هي القمة')],
       ['positioning', 'compass', tt('Strategic Position', 'المكانة الاستراتيجية'), tt('The working theme of the Summit', 'الموضوع الرئيسي للقمة')],
       ['goals', 'target', tt('Summit Goals', 'أهداف القمة'), tt('What are the Summit goals', 'ما هي أهداف القمة')],
       ['model', 'repeat', tt('Summit Operating Model', 'نموذج عمل القمة'), tt('Dialogue, Partnership, Action', 'الحوار، الشراكة، التنفيذ')],
       ['tracks', 'layers', tt('Proposed Pillars', 'المحاور المقترحة'), tt('The 8 tracks of the Summit', '8 مسارات تركز عليها القمة')],
-      ['audience', 'users', tt('Target Audience', 'الجمهور المستهدف'), tt('Who takes part', 'مَن يشارك في القمة')],
       ['models', 'award', tt('Success Models', 'النماذج الناجحة'), tt('Egyptian models and their impact', 'نماذج مصرية وأثرها في المجتمع')],
       ['partners', 'handshake', tt('Partnership Scope', 'مجال الشراكة'), tt('Who the Summit seeks to partner with', 'الجهات التي تسعى القمة للشراكة معها')],
       ['matchmaking', 'calendar', tt('Networking meetings', 'لقاءات التعارف'), tt('Meetings arranged by NACDW at the Summit', 'لقاءات يرتبها التحالف أثناء القمة')]

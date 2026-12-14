@@ -66,7 +66,7 @@
     h += '<div class="spk" id="speech" data-spk><div class="spk__media" data-reveal="clip">' +
       Q.map(function (q, i) { return '<figure class="spk__ph' + (i ? '' : ' on') + '" data-i="' + i + '"><img src="' + q.img + '" alt="' + E(q.who) + '" style="object-position:' + (q.pos || 'center') + '"' + (i ? ' loading="lazy"' : '') + '></figure>'; }).join('') +
       '<span class="spk__mark">' + ico('quote') + '</span></div>' +
-      '<div class="spk__body"><div class="eyebrow eyebrow--light" data-reveal data-spk-label>' + tt('The President’s word', 'كلمة الرئيس') + '</div>' +
+      '<div class="spk__body"><div class="eyebrow eyebrow--light" data-reveal data-spk-label>' + tt('From the Alliance leaders', 'من كلمات قيادات التحالف') + '</div>' +
       '<div class="spk__quotes" aria-live="polite">' + Q.map(function (q, i) {
         return '<blockquote class="spk__q' + (i ? '' : ' on') + (q.long ? ' spk__q--long' : '') + '" data-i="' + i + '" data-label="' + (q.key.indexOf('sisi') === 0 ? tt('The President’s word', 'كلمة الرئيس') : tt('From the Alliance leaders', 'من كلمات قيادات التحالف')) + '"' + (i ? ' hidden' : '') + '><p data-spk-text>' + E(q.text) + '</p>' +
           '<footer><b>' + E(q.who) + '</b><span>' + E(q.where) + '</span></footer></blockquote>';
@@ -107,10 +107,10 @@
     var gcol = ['#23968B', '#4DB3A9', '#F08A24', '#F7B267', '#4FC3F7', '#7ED6A0', '#FFD08A'];
     var mk = function (i) { return '<a class="zlink" href="#/register/' + gsec[i] + '"><mark style="--c:' + gcol[i] + ';--i:' + i + '">' + groups[i] + '</mark></a>'; };
     var statement = C.isAr()
-      ? 'قمة وطنية ودولية رفيعة المستوى تجمع ' + mk(0) + ' و' + mk(1) + ' و' + mk(2) + ' و' + mk(3) + ' و' + mk(4) + ' و' + mk(5) + ' و' + mk(6) + ' حول أولويات التنمية في مصر.'
-      : 'A high-level national and international platform that brings ' + mk(0) + ', ' + mk(1) + ', ' + mk(2) + ', ' + mk(3) + ', ' + mk(4) + ', ' + mk(5) + ' and ' + mk(6) + " together around Egypt's development priorities.";
+      ? 'قمة مصرية رفيعة المستوى تجمع الحكومة بمشاركات محلية ودولية، تجمع ' + mk(0) + ' و' + mk(1) + ' و' + mk(2) + ' و' + mk(3) + ' و' + mk(4) + ' و' + mk(5) + ' و' + mk(6) + ' وبعض المشاركات الدولية حول أولويات التنمية في مصر.'
+      : 'A high-level Egyptian summit that brings Government together with local and international participation: ' + mk(0) + ', ' + mk(1) + ', ' + mk(2) + ', ' + mk(3) + ', ' + mk(4) + ', ' + mk(5) + ' and ' + mk(6) + ", with some international participants, around Egypt's development priorities.";
     h += '<section class="zoom" id="concept" data-fx="sticky"><div class="zoom__sticky">' +
-      '<div class="zoom__pre container"><div class="eyebrow">' + tt('Summit Concept', 'مفهوم القمة') + '</div><h2 class="h2">' + tt('A high-level <em>national and international platform.</em>', 'قمة وطنية ودولية <em>رفيعة المستوى.</em>') + '</h2></div>' +
+      '<div class="zoom__pre container"><div class="eyebrow">' + tt('Summit Concept', 'مفهوم القمة') + '</div><h2 class="h2">' + tt('A high-level Egyptian platform <em>bringing Government together with regional, local and international participation.</em>', 'منصة مصرية رفيعة المستوى <em>تجمع الحكومة بمشاركات إقليمية ومحلية ودولية.</em>') + '</h2></div>' +
       '<div class="zoom__frame"><img src="assets/img/summit-hall.jpg" alt=""><div class="zoom__shade"></div></div>' +
       '<div class="zoom__copy container"><div class="eyebrow eyebrow--light">' + tt('Summit Concept', 'مفهوم القمة') + '</div><p class="zoom__statement">' + statement + '</p>' +
       '<div class="zoom__meta"><span>' + ico('calendar') + E(D.summit.when) + '</span></div></div>' +
@@ -152,14 +152,6 @@
       C.head({ eyebrow: tt('Summit map', 'خريطة القمة'), title: tt('Categories, Tracks, <em>Operating model</em>', 'الفئات، المسارات، <em>نموذج العمل</em>'), lede: tt('All parts of the Summit in one map. Open the map and tap any part to see what it is.', 'كل أجزاء القمة في خريطة واحدة. افتح الخريطة واضغط على أي جزء لتعرف ما هو.') }) +
       legend() + '<div class="btns">' + C.btn(tt('Open the summit map', 'افتح خريطة القمة'), '#/ring', 'primary', 'orbit') + '</div>' +
       '</div><div class="ringsec__visual" data-ring="teaser">' + RING.big() + '<div class="ringtip" role="tooltip"></div></div></div></section>';
-
-    /* ---- TARGET AUDIENCE ---- */
-    h += '<section class="section aud" id="audience"><div class="container">' +
-      C.head({ center: true, eyebrow: tt('Target Audience', 'الجمهور المستهدف'), title: tt('Who takes part <em>in the Summit</em>', 'مَن يشارك <em>في القمة</em>'), lede: tt('Choose your category to register.', 'اختر فئتك للتسجيل.') }) +
-      '<div class="aud__grid"><div class="aud__core" data-reveal><h3>' + ico('users') + tt('Core audience', 'الجمهور الأساسي') + '</h3><ul>' +
-      D.stakeholders.map(function (s) { return '<li><a href="#/register/' + s.sector + '" style="--c:' + s.color + '"><span class="aud__ic">' + ico(s.icon) + '</span><span>' + E(s.line) + '</span>' + C.arrow() + '</a></li>'; }).join('') +
-      '</ul></div><div class="aud__vip" data-reveal style="--d:.1s">' + arcsDeco() + '<h3>' + ico('award') + tt('VIP participation', 'مشاركة كبار الشخصيات') + '</h3><ul>' +
-      D.vip.map(function (v, i) { return '<li style="--i:' + i + '"><span>0' + (i + 1) + '</span>' + E(v) + '</li>'; }).join('') + '</ul></div></div></div></section>';
 
     /* ---- SUCCESS MODELS (written in assets/js/models.js) ---- */
     var models = (window.SUCCESS_MODELS || []).filter(function (m) { return m && m.title; });
